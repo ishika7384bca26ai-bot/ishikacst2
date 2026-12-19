@@ -1,0 +1,42 @@
+.profile {
+    border: 2px solid black;
+    margin: 20px;
+    padding: 25px;
+}
+
+h1 {
+    font-family: Arial;
+    font-size: 30px;
+    color: darkblue;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 20px;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+.intro {
+    font-family: Georgia;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.email {
+    text-decoration: underline;
+}
+
+.details {
+    border: 1px dashed gray;
+    margin: 10px;
+    padding: 15px;
+}
+
+h3 {
+    text-align: center;
+    text-transform: capitalize;
+    color: darkgreen;
+}

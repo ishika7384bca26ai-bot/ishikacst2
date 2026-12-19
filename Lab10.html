@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Academic Performance Dashboard</title>
+    <link rel="stylesheet" href="style10.css">
+</head>
+<body>
+
+<h2>Student Academic Performance Dashboard</h2>
+
+<div class="box">
+    <h3>Student Details Form</h3>
+
+    <label>Student Name:</label><br>
+    <input type="text" id="name" placeholder="Enter Student Name" required><br><br>
+
+    <label>Student ID:</label><br>
+    <input type="number" id="sid" placeholder="Enter Student ID" required><br><br>
+
+    <label>Course:</label><br>
+    <select id="course">
+        <option>BCA</option>
+        <option>BBA</option>
+        <option>B.Tech</option>
+    </select><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="Male" checked> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    <br><br>
+
+    <label>Subjects:</label><br>
+    <input type="checkbox" value="HTML" checked> HTML
+    <input type="checkbox" value="CSS"> CSS
+    <input type="checkbox" value="JavaScript"> JavaScript
+    <br><br>
+
+    <label>Marks (0-100):</label><br>
+    <div class="row">
+        <input type="number" id="m1" placeholder="Subject 1 Marks" min="0" max="100" required>
+        <input type="number" id="m2" placeholder="Subject 2 Marks" min="0" max="100" required>
+        <input type="number" id="m3" placeholder="Subject 3 Marks" min="0" max="100" required>
+    </div>
+    <br>
+
+    <button onclick="calculateResult()">Calculate Result</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="script10.js"></script>
+</body>
+</html>
